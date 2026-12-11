@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+Disallow: /dashboard
+Disallow: /dashboard/
+Disallow: /counsellor/
+Disallow: /meeting/
+Disallow: /auth/
+Disallow: /api/
+
+Sitemap: https://sukoonai.com/sitemap.xml
+

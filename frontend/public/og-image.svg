@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f8f9ff"/>
+      <stop offset="55%" stop-color="#eef2ff"/>
+      <stop offset="100%" stop-color="#e6fffa"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="25%" cy="25%" r="55%">
+      <stop offset="0%" stop-color="#4f46e5" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#4f46e5" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="80%" cy="75%" r="55%">
+      <stop offset="0%" stop-color="#0d9488" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#0d9488" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="630" fill="url(#glow1)"/>
+  <rect width="1200" height="630" fill="url(#glow2)"/>
+  <rect x="64" y="64" width="1072" height="502" rx="28" fill="#ffffff" fill-opacity="0.88" stroke="#c7d2fe" stroke-width="2"/>
+  <rect x="120" y="130" width="64" height="64" rx="16" fill="#4f46e5" fill-opacity="0.12" stroke="#4f46e5" stroke-opacity="0.3"/>
+  <circle cx="152" cy="162" r="14" fill="#4f46e5"/>
+  <text x="204" y="173" font-family="Poppins, Arial, sans-serif" font-size="36" font-weight="700" fill="#1e1b4b">Sukoon<tspan fill="#4f46e5">AI</tspan></text>
+  <text x="120" y="275" font-family="Poppins, Arial, sans-serif" font-size="54" font-weight="700" fill="#111827">A safe space to pause,</text>
+  <text x="120" y="345" font-family="Poppins, Arial, sans-serif" font-size="54" font-weight="700" fill="#4f46e5">talk, and heal.</text>
+  <text x="120" y="420" font-family="Karla, Arial, sans-serif" font-size="26" fill="#4b5563">24/7 AI Therapy Companion · Licensed Human Counsellors · Mood Tracking</text>
+  <text x="120" y="505" font-family="Karla, Arial, sans-serif" font-size="20" font-weight="600" fill="#0d9488">100% Confidential &amp; RLS Encrypted  ·  sukoonai.com</text>
+</svg>
+

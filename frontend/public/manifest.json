@@ -1,0 +1,22 @@
+{
+  "name": "SukoonAI - AI Therapy & Professional Counselling",
+  "short_name": "SukoonAI",
+  "description": "Your compassionate AI mental health companion for emotional support, 1-on-1 counsellor video bookings, mood tracking, and mindfulness games.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fbfcff",
+  "theme_color": "#4f46e5",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "/favicon.ico",
+      "sizes": "64x64 32x32 24x24 16x16",
+      "type": "image/x-icon"
+    }
+  ]
+}
