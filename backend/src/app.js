@@ -7,10 +7,23 @@ import { errorHandler, notFoundHandler } from "./middleware/errorMiddleware.js"
 
 export function createApp() {
   const app = express()
+  const allowedOrigins = env.corsOrigin
+    .split(",")
+    .map((origin) => origin.trim())
+    .filter(Boolean)
 
   app.use(
     cors({
-      origin: env.corsOrigin.split(",").map((origin) => origin.trim()),
+      origin(origin, callback) {
+        if (!origin) return callback(null, true)
+        if (allowedOrigins.includes("*") || allowedOrigins.includes(origin)) {
+          return callback(null, true)
+        }
+        if (env.isVercel && /^https:\/\/[a-z0-9-]+\.vercel\.app$/i.test(origin)) {
+          return callback(null, true)
+        }
+        return callback(null, false)
+      },
       credentials: true,
     })
   )
@@ -36,4 +49,3 @@ export function createApp() {
 
   return app
 }
-
