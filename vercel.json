@@ -15,7 +15,7 @@
       "destination": "/api/index.js?__path=$1"
     },
     {
-      "source": "/(.*)",
+      "source": "/((?!api/|assets/|sounds/|favicon|og-image|manifest|robots|sitemap|Logo\\.svg).*)",
       "destination": "/index.html"
     }
   ]
